@@ -1,6 +1,10 @@
-<div align="center">
+# Jawa Sakher · Full-Stack Developer
 
-<img src="./assets/profile-banner.svg" width="960" alt="Jawa Sakher — Full-Stack Developer. React, TypeScript, Node.js, and PostgreSQL. UI, API, and data." />
+Selected web and mobile projects by Jawa Sakher, covering responsive interfaces, REST APIs and database-backed applications.
+
+![Jawa Sakher · Full-Stack Developer preview](./assets/profile-banner.svg)
+
+<div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=cloudflare&logoColor=5EEAD4)](https://jawasakher-portfolio.jawasakher.workers.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=7DD3FC)](https://www.linkedin.com/in/jawasakher/) [![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=C4B5FD)](mailto:jawasakher@gmail.com)
 
